@@ -32,3 +32,4 @@ Date of this summary: 2026-12-16.
 25. Grid edge gap now 4 px too (`main` padding), matching the card gap.
 
 26. Sort by: new Random option (stable seeded order; Random or the direction button makes a new order).
+27. Thumbnail cache capped (THUMB_CAP=4000, target THUMB_KEEP=3000) with LRU eviction via a new `thumbmeta` IndexedDB store; old thumbnails are deleted on GC, on file deletion, and on folder removal so long browsing sessions no longer grow memory without bound.
